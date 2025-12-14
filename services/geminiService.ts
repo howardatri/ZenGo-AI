@@ -1,0 +1,1 @@
+// 此文件已废弃，由本地 analysisService.ts 替代以实现离线运行。

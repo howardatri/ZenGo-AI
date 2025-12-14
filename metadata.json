@@ -1,0 +1,5 @@
+{
+  "name": "ZenGomoku AI - Pro Edition",
+  "description": "A sophisticated Gomoku (Five in a Row) game featuring a custom Minimax AI with Alpha-Beta pruning and Gemini-powered strategic commentary.",
+  "requestFramePermissions": []
+}
